@@ -1,8 +1,4 @@
 import React, { useEffect, useState } from "react";
-import {
-  MdOutlineKeyboardArrowDown,
-  MdOutlineKeyboardArrowUp,
-} from "react-icons/md";
 import { Skill } from "../../Utils/Skill";
 
 const Skills = ({ getTheme }) => {
@@ -38,7 +34,7 @@ const Skills = ({ getTheme }) => {
         >
           {Skill.map((skill, index) => (
             <div
-              key={skill.id}
+              key={skill._id}
               className={`d-flex flex-column align-items-center justify-content-center p-0 rounded-2`}
               style={{
                 order: skill.id <= 8 ? skill.id : Skill.length - (Skill.id - 9),
@@ -48,7 +44,11 @@ const Skills = ({ getTheme }) => {
                 width: "120px",
               }}
             >
-              <img src={skill.path} alt="skill" style={{ maxHeight: "55px" }} />
+              {skill.icon ? (
+                <skill.icon size={50} color={skill.color} />
+              ) : (
+                <img src={skill.path} alt="skill" style={{ maxHeight: "55px" }} />
+              )}
               <div
                 className={`py-2 text-center text-uppercase text-white fw-bolder`}
                 style={{fontSize:"10px"}}

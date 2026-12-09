@@ -6,7 +6,7 @@ export const Projects = [
     date: "Oct - Nov 2023",
     description:
       "Developed MovieBuzz, a movie streaming platform using the MERN stack with features like genre-based filtering, dynamic search, movie playback, and subscription purchasing with Braintree. Built a secure backend and integrated Firebase for storing images and videos.",
-    skills: "React, Node, mongodb, Firebase, Payment Integreation",
+    skills: "React, Node, mongodb, Firebase, Payment Integration",
     image: "/images/project4/Landingpage.png",
     link: "https://moviebuzz-jade-one.vercel.app/register",
     gitRipo: "https://github.com/pintuSINGH2000/MovieBuzz",
@@ -19,7 +19,7 @@ export const Projects = [
     date: "Oct - Nov 2023",
     description:
       "Developed a feature-rich chatting application using Next.js and React, integrating ZegoCloud for video and audio calling. Implemented live chat with features like sending audio, documents, emojis, and more, along with secure Google login functionality for seamless user access.",
-    skills: "React, Nextjs, mongodb, zegoClud",
+    skills: "React, Nextjs, mongodb, ZegoCloud",
     image: "/images/chitchat.png",
     link: "https://github.com/pintuSINGH2000/chitchat-frontend",
     gitRipo: "https://github.com/pintuSINGH2000/chitchat-backend",
@@ -44,7 +44,7 @@ export const Projects = [
     slug: "quizzie",
     date: "June - July 2024",
     description:
-      "Developed Quizzi, an app for creating, sharing, and analyzing quizzes and polls, with features like timers, quiz analytics, and poll insights.Allowing secure access for admins while restricting unauthorized users to only participate in quizzes and polls.",
+      "Developed Quizzie, an app for creating, sharing, and analyzing quizzes and polls, with features like timers, quiz analytics, and poll insights.Allowing secure access for admins while restricting unauthorized users to only participate in quizzes and polls.",
       skills: "React, Node, mongodb, Github",
     image: "/images/quiz.png",
     link: "https://quiz-app-frontend-xi.vercel.app/",
@@ -59,8 +59,8 @@ export const Projects = [
     description:"Developed TaskManager, an app for creating, assigning, and tracking tasks with features like progress dashboards, task filtering, and analytics on completion rates and priorities.It includes secure user management and restricts unauthorized users to read-only task views.",
     skills: "React, Node, mongodb, Postman, Render",
     image: "/images/task.png",
-    link: "https://quiz-app-frontend-xi.vercel.app/",
-    gitRipo: "https://github.com/pintuSINGH2000/QuizApp-frontend",
+    link: "https://task-manager-ten-alpha.vercel.app/login",
+    gitRipo: "https://github.com/pintuSINGH2000/task-manager",
     video: "https://youtu.be/yjGS-H3uQCs",
   },
   {
@@ -70,7 +70,7 @@ export const Projects = [
     date: "July - Aug 2023",
     description:
       "Developed a feature-rich E-commerce application with dynamic product selection, authentication, shopping cart, and checkout functionality. Built REST APIs following best practices and utilized MongoDB for efficient data storage, ensuring seamless backend integration and user experience.",
-    skills: "React, Node, mongodb, Payment Integreation",
+    skills: "React, Node, mongodb, Payment Integration",
     image: "/images/project1/landingpage.png",
     link: "https://ecommerce.cyclic.cloud/",
     gitRipo: "https://github.com/pintuSINGH2000/Ecommerce",

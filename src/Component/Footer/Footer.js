@@ -69,7 +69,7 @@ const Footer = ({ getTheme }) => {
             theme !== "dark" && "text-dark-blue"
           }`}
         >
-          <h1 className="pt-4 w-auto fw-bold mx-auto ">Lets Work Together</h1>
+          <h1 className="pt-4 w-auto fw-bold mx-auto ">Let's Work Together</h1>
         </div>
         <p className="text-center w-75">
           I’m excited about the opportunity to bring my skills and passion for{" "}

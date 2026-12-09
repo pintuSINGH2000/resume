@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import Typewriter from "typewriter-effect";
+import { FiDownload } from "react-icons/fi";
 
 const Introduction = ({ getTheme, scrollToSection, footerRef }) => {
   const [theme, setTheme] = useState(getTheme);
@@ -31,28 +32,39 @@ const Introduction = ({ getTheme, scrollToSection, footerRef }) => {
           {" "}
           <Typewriter
             options={{
-              strings: ["Full Stack Developer", "MERN Stack Developer"],
+              strings: ["Full Stack Developer", "MERN Stack Developer", "3+ Years of Experience"],
               autoStart: true,
               loop: true,
             }}
           />
         </h1>
         <p data-bs-theme={theme}>
-          I am a skilled MERN stack developer with expertise in building
-          scalable, user-friendly web applications using MongoDB, Express.js,
-          React, and Node.js. I specialize in crafting responsive front-end
-          interfaces, designing robust back-end architectures, and delivering
-          efficient, optimized solutions. Passionate about problem-solving and
-          continuous learning, I thrive in Agile environments to create
-          innovative applications.
+          I am a MERN / Full Stack developer with 3+ years of experience building scalable, production-grade
+          web applications with React, Next.js, Node.js, TypeScript, MongoDB and
+          PostgreSQL. Currently at DevScript (Fusion Code), I lead work on an
+          enterprise telecom GIS platform with hybrid Leaflet / Google Maps
+          rendering, offline-first sync, Salesforce & ArcGIS integrations, and
+          AI-powered document extraction with the Claude API. Passionate about
+          problem-solving, performance and clean architecture.
         </p>
-        <div
-          className="btn btn-primary primary-button w-25 border-0 rounded-2"
-          aria-label="Basic example"
-          data-bs-theme={theme}
-          onClick={() => scrollToSection(footerRef)}
-        >
-          Hire me
+        <div className="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
+          <div
+            className="btn btn-primary primary-button border-0 rounded-2 px-4"
+            aria-label="Hire me"
+            data-bs-theme={theme}
+            onClick={() => scrollToSection(footerRef)}
+          >
+            Hire me
+          </div>
+          <a
+            href="https://drive.google.com/file/d/1gQeh7x6EEifORljwxxUEkQH0bGQjJ8eE/view?usp=sharing"
+            target="_blank"
+            rel="noreferrer"
+            className="btn rounded-2 px-4 d-inline-flex align-items-center gap-2"
+            style={{ border: "2px solid #FD6F00", color: "#FD6F00" }}
+          >
+            <FiDownload /> View Resume
+          </a>
         </div>
       </div>
       <div className="col-md-6 text-center order-1 order-md-2 position-relative d-flex align-items-center justify-content-center">

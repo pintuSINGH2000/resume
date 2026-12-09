@@ -1,3 +1,8 @@
+import {
+  SiTypescript, SiTailwindcss, SiAntdesign, SiPostgresql, SiFirebase, SiSupabase,
+  SiLeaflet, SiGooglemaps, SiStripe, SiSalesforce, SiClaude, SiOpenai,
+} from "react-icons/si";
+
 export const Skill = [
     {
         _id:1,
@@ -79,4 +84,16 @@ export const Skill = [
         name:"Https",
         path:"/images/https.png"
     },
+    { _id: 17, name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
+    { _id: 18, name: "Tailwind CSS", icon: SiTailwindcss, color: "#38BDF8" },
+    { _id: 19, name: "Ant Design", icon: SiAntdesign, color: "#1677FF" },
+    { _id: 20, name: "PostgreSQL", icon: SiPostgresql, color: "#4169E1" },
+    { _id: 21, name: "Firebase", icon: SiFirebase, color: "#FFCA28" },
+    { _id: 22, name: "Supabase", icon: SiSupabase, color: "#3ECF8E" },
+    { _id: 23, name: "Leaflet", icon: SiLeaflet, color: "#199900" },
+    { _id: 24, name: "Google Maps", icon: SiGooglemaps, color: "#34A853" },
+    { _id: 25, name: "Salesforce", icon: SiSalesforce, color: "#00A1E0" },
+    { _id: 26, name: "Stripe", icon: SiStripe, color: "#635BFF" },
+    { _id: 27, name: "Claude API", icon: SiClaude, color: "#D97757" },
+    { _id: 28, name: "OpenAI API", icon: SiOpenai, color: "#ffffff" },
 ]

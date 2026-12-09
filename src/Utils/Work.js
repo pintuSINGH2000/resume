@@ -1,31 +1,41 @@
 export const Works = [
-    {
-      _id: 1,
-      Company_name: "Almashines, Ahmedabad",
-      stack: "Full Stack Developer",
-      date: "Feb 2023 - Aug 2023",
-      Experience: "As a Full-Stack Development Intern, I worked on building responsive web applications using Angular, PHP, and MySQL. I contributed to developing features, implementing RESTful APIs, and optimizing performance while collaborating with Agile teams and utilizing Git for version control.",
-      logo:"/images/almashines.png",
-      certificate:"/images/work1/Almashines.pdf"
-    },
-    {
-        _id: 1,
-        Company_name: "Cuvette , Banglore",
-        stack: "MERN Developer Itern",
-        date: "Nov 2024 - Jul 2024",
-        Experience: "Mastered core React.js concepts like components, state management, and event handling to build interactive UIs. Gained expertise in Node.js for server-side development, Express.js for routing and authentication, and MongoDB for efficient data storage and CRUD operations, enabling robust full-stack web development.",
-        logo:"/images/cuvette.svg",
-        certificate:"/images/work1/Almashines.pdf"
-      }
-      ,
-      {
-        _id: 1,
-        Company_name: "Kognics, Jaipur",
-        stack: "MERN Stack Developer",
-        date: "Aug 2024- Present",
-        Experience: "Redesigned the frontend of an education system to enhance user experience and optimized loading times by improving data fetching strategies. Improved APIs to ensure accurate data retrieval, resolved critical bugs, and implemented dynamic search functionality across courses, learning paths, and events with efficient backend integration.",
-        logo:"/images/kognics.png",
-        certificate:"/images/work1/Almashines.pdf"
-      }
-  ];
-  
+  {
+    _id: 1,
+    Company_name: "Almashines, Ahmedabad",
+    stack: "Full Stack Developer",
+    date: "Feb 2023 - Aug 2023",
+    Experience:
+      "Developed end-to-end frontend and backend features for core alumni portal modules (Jobs, Mentorship, and Form Handling) and contributed to unit testing in an Agile environment.",
+    logo: "/images/almashines.png",
+    certificate: "/images/work1/Almashines.pdf",
+  },
+  {
+    _id: 2,
+    Company_name: "Cuvette, Bangalore",
+    stack: "MERN Stack Developer Intern",
+    date: "Nov 2023 - Jul 2024",
+    Experience:
+      "Mastered core React.js concepts like components, JSX, state management, and event handling to build dynamic UIs. Built server-side applications with Node.js and Express.js for routing, authentication, and session management, and managed data efficiently with MongoDB CRUD operations.",
+    logo: "/images/cuvette.svg",
+  },
+  {
+    _id: 3,
+    Company_name: "Kognics, Jaipur",
+    stack: "MERN Stack Developer Intern",
+    date: "Aug 2024 - Dec 2024",
+    Experience:
+      "Redesigned the frontend and optimized API data fetching for an education platform, improving load times across courses and learning paths while implementing multi-table dynamic search. Built a real-time group feed notification system and integrated OpenAI APIs to automate course description generation.",
+    logo: "/images/kognics.png",
+  },
+  {
+    _id: 4,
+    Company_name: "DevScript (Fusion Code), Remote",
+    stack: "MERN Stack Developer",
+    date: "Feb 2025 - Present",
+    Experience:
+      "Lead contributor to a multi-tenant telecom GIS platform unifying Salesforce, Esri ArcGIS, and Katapult Pro; architected a dual-engine Leaflet/OpenStreetMap and Google Maps wrapper that eliminated map API costs. Eliminated production server errors with consolidated PostgreSQL rollup queries and durable caching, engineered lease-fenced ArcGIS-PostgreSQL incremental sync and an offline-first IndexedDB outbox. Integrated the Claude API to extract metadata and drawing coordinates from construction permit PDFs onto live maps, and built an Event Management Platform with Stripe payments, SendGrid and push notifications, scraping cron jobs, and AI event classification.",
+    logo: "/images/devscript.png",
+    logoText: "DevScript",
+    logoBg: "#000000",
+  },
+];
